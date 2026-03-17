@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Nova Studio</title>
+  <meta name="description" content="Découvrez les services de Nova Studio.">
+  <meta property="og:title" content="Services — Nova Studio">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    details {
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      margin-bottom: 10px;
+      background: white;
+    }
+
+    summary {
+      padding: 12px 16px;
+      cursor: pointer;
+      font-weight: bold;
+      color: #1a3c2e;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+    summary::before { content: '▶ '; font-size: 12px; }
+    details[open] summary::before { content: '▼ '; }
+
+    details p {
+      padding: 0 16px 14px;
+      margin: 0;
+    }
+
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .pricing-table th {
+      background-color: #1a3c2e;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .pricing-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid #eee;
+      text-align: center;
+    }
+
+    .pricing-table td:first-child {
+      text-align: left;
+      font-weight: bold;
+    }
+
+    .pricing-table tr:hover {
+      background-color: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Nova<span>.</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- SERVICES avec details/summary -->
+    <section>
+      <h2>Nos services</h2>
+
+      <details>
+        <summary>🎨 Design UI/UX</summary>
+        <p>Création d'interfaces intuitives : wireframes, maquettes et prototypes interactifs adaptés à vos besoins.</p>
+      </details>
+
+      <details>
+        <summary>💻 Développement Web</summary>
+        <p>Sites vitrines, e-commerce ou applications web en HTML, CSS, JavaScript, React et Node.js.</p>
+      </details>
+
+      <details>
+        <summary>📱 Application Mobile</summary>
+        <p>Applications iOS et Android avec React Native. Publication sur App Store et Google Play incluse.</p>
+      </details>
+
+      <details>
+        <summary>📈 SEO & Stratégie Digitale</summary>
+        <p>Audit SEO, optimisation technique, campagnes Google Ads et reporting mensuel détaillé.</p>
+      </details>
+
+      <details>
+        <summary>✍️ Branding</summary>
+        <p>Logo, identité visuelle, charte graphique et supports de communication cohérents.</p>
+      </details>
+
+      <details>
+        <summary>🔒 Maintenance</summary>
+        <p>Hébergement, mises à jour régulières, sauvegardes et support par email inclus.</p>
+      </details>
+
+    </section>
+
+    <!-- TABLEAU DES TARIFS -->
+    <section>
+      <h2>Tarifs</h2>
+      <table class="pricing-table">
+        <thead>
+          <tr>
+            <th>Fonctionnalité</th>
+            <th>Essentiel</th>
+            <th>Pro</th>
+            <th>Entreprise</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td colspan="4" style="background:#f0f4f2;font-weight:bold;color:#1a3c2e">Tarifs</td>
+          </tr>
+          <tr>
+            <td>Prix mensuel</td>
+            <td>490 €</td>
+            <td>990 €</td>
+            <td>Sur mesure</td>
+          </tr>
+          <tr>
+            <td colspan="4" style="background:#f0f4f2;font-weight:bold;color:#1a3c2e">Inclus</td>
+          </tr>
+          <tr>
+            <td>Site responsive</td>
+            <td>✅</td>
+            <td>✅</td>
+            <td>✅</td>
+          </tr>
+          <tr>
+            <td>CMS intégré</td>
+            <td>❌</td>
+            <td>✅</td>
+            <td>✅</td>
+          </tr>
+          <tr>
+            <td>Application mobile</td>
+            <td>❌</td>
+            <td>❌</td>
+            <td>✅</td>
+          </tr>
+          <tr>
+            <td>Chef de projet dédié</td>
+            <td>❌</td>
+            <td>✅</td>
+            <td>✅</td>
+          </tr>
+          <tr>
+            <td>Support email</td>
+            <td>✅</td>
+            <td>✅</td>
+            <td>✅</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Galerie</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p>© 2025 Nova Studio — Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>

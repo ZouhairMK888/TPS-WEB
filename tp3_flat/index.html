@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Studio — Accueil</title>
+  <meta name="description" content="Nova Studio, agence créative spécialisée en design et développement web.">
+  <meta property="og:title" content="Nova Studio — Accueil">
+  <meta property="og:description" content="Design et développement web sur mesure.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero {
+      background-color: #1a3c2e;
+      color: white;
+      padding: 60px 30px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 12px;
+      color: white;
+    }
+
+    .hero p {
+      font-size: 17px;
+      color: #bbb;
+      margin-bottom: 25px;
+    }
+
+    /* Vidéo responsive */
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%; /* ratio 16:9 */
+      height: 0;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .testimonial {
+      border-left: 4px solid #2e6e50;
+      padding-left: 15px;
+      margin-bottom: 15px;
+      color: #555;
+      font-style: italic;
+    }
+
+    .testimonial cite {
+      display: block;
+      font-style: normal;
+      font-weight: bold;
+      font-size: 13px;
+      margin-top: 5px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Nova<span>.</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Bienvenue chez Nova Studio</h1>
+    <p>Nous créons des sites web modernes, accessibles et performants.</p>
+    <a href="contact.html" class="btn">Démarrer un projet</a>
+  </section>
+
+  <main>
+
+    <!-- VIDÉO DE PRÉSENTATION -->
+    <section>
+      <h2>Qui sommes-nous ?</h2>
+      <p>Découvrez Notre Studio et notre façon de travailler en vidéo :</p>
+
+      <!-- Vidéo YouTube embarquée -->
+      <div class="video-wrapper">
+        <iframe
+          src="https://www.youtube.com/embed/ysz5S6PUM-U"
+          title="Vidéo de présentation Nova Studio"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </div>
+
+      <p style="margin-top: 12px; font-size: 14px; color: #888;">
+        Vous pouvez remplacer ce lien par votre propre vidéo YouTube —
+        il suffit de changer l'ID dans l'URL :
+        <code>https://www.youtube.com/embed/<strong>VOTRE_ID</strong></code>
+      </p>
+    </section>
+
+    <!-- SERVICES -->
+    <section>
+      <h2>Nos services</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>🎨 Design</h3>
+          <p>Interfaces soignées et centrées sur l'utilisateur.</p>
+        </div>
+        <div class="card">
+          <h3>💻 Développement</h3>
+          <p>Sites web rapides, propres et accessibles.</p>
+        </div>
+        <div class="card">
+          <h3>📱 Mobile</h3>
+          <p>Applications iOS et Android sur mesure.</p>
+        </div>
+        <div class="card">
+          <h3>📈 SEO</h3>
+          <p>Visibilité optimisée sur les moteurs de recherche.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TÉMOIGNAGES -->
+    <section>
+      <h2>Témoignages clients</h2>
+
+      <div class="testimonial">
+        <p>Nova Studio a transformé notre site en quelques semaines. Résultat bluffant !</p>
+        <cite>— Sophie M., Directrice Marketing</cite>
+      </div>
+
+      <div class="testimonial">
+        <p>Équipe professionnelle et réactive. Notre trafic a doublé en 3 mois.</p>
+        <cite>— Karim D., CEO TechStartup</cite>
+      </div>
+
+      <div class="testimonial">
+        <p>Je recommande Nova Studio sans hésiter. Délais respectés, qualité au top.</p>
+        <cite>— Lucie R., Fondatrice Studio Botanik</cite>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Galerie</a>
+      <a href="contact.html">Contact</a>
+      <a href="#">Mentions légales</a>
+    </div>
+    <p>© 2025 Nova Studio — Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>

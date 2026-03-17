@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Nova Studio</title>
+  <meta name="description" content="Contactez Nova Studio pour démarrer votre projet web.">
+  <meta property="og:title" content="Contact — Nova Studio">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .contact-grid form {
+      flex: 1 1 300px;
+    }
+
+    .contact-grid aside {
+      flex: 1 1 250px;
+    }
+
+    aside p {
+      margin-bottom: 10px;
+    }
+
+    aside strong {
+      color: #1a3c2e;
+    }
+
+    .map-wrapper {
+      margin-top: 20px;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid #ddd;
+    }
+
+    .map-wrapper iframe {
+      display: block;
+      width: 100%;
+    }
+
+    button[type="submit"] {
+      padding: 11px 24px;
+      background-color: #1a3c2e;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #2e6e50;
+    }
+
+    .cgu-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+
+    .cgu-row a { color: #2e6e50; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Nova<span>.</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Contactez-nous</h2>
+
+      <div class="contact-grid">
+
+        <!-- FORMULAIRE -->
+        <form action="#" method="post">
+
+          <div class="form-field">
+            <label for="prenom">Prénom *</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required autocomplete="given-name">
+          </div>
+
+          <div class="form-field">
+            <label for="nom">Nom *</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom" required autocomplete="family-name">
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="vous@exemple.com" required autocomplete="email">
+          </div>
+
+          <div class="form-field">
+            <label for="telephone">Téléphone</label>
+            <input
+              type="tel"
+              id="telephone"
+              name="telephone"
+              placeholder="06 12 34 56 78"
+              pattern="^(?:(?:\+|00)33|0)\s*[1-9](?:[\s.-]*\d{2}){4}$"
+              autocomplete="tel"
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="service">Service souhaité</label>
+            <select id="service" name="service">
+              <option value="" disabled selected>-- Choisir un service --</option>
+              <option value="design">Design</option>
+              <option value="dev">Développement Web</option>
+              <option value="mobile">Mobile</option>
+              <option value="seo">SEO</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message *</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Décrivez votre projet..."
+              required
+              minlength="20"
+            ></textarea>
+          </div>
+
+          <div class="cgu-row">
+            <input type="checkbox" id="rgpd" name="rgpd" required>
+            <label for="rgpd">
+              J'accepte la <a href="#">politique de confidentialité</a> *
+            </label>
+          </div>
+
+          <button type="submit">Envoyer le message</button>
+
+        </form>
+
+        <!-- INFOS + CARTE -->
+        <aside>
+          <h3>Nos coordonnées</h3>
+          <p><strong>Adresse :</strong><br>12 rue du Design, 75003 Paris</p>
+          <p><strong>Téléphone :</strong><br><a href="tel:+33123456789">+33 1 23 45 67 89</a></p>
+          <p><strong>Email :</strong><br><a href="mailto:hello@novastudio.fr">hello@novastudio.fr</a></p>
+          <p><strong>Horaires :</strong><br>Lun — Ven : 9h — 18h</p>
+
+          <!-- Carte iframe -->
+          <div class="map-wrapper">
+            <iframe
+              title="Localisation de Nova Studio à Paris"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=2.338%2C48.860%2C2.368%2C48.875&layer=mapnik&marker=48.867%2C2.353"
+              width="100%"
+              height="220"
+              loading="lazy"
+              allowfullscreen
+              style="border:0"
+            ></iframe>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- FAQ simple -->
+    <section>
+      <h2>Questions fréquentes</h2>
+
+      <details>
+        <summary>Quel est votre délai moyen ?</summary>
+        <p>Entre 3 et 6 semaines pour un site vitrine, après validation des maquettes.</p>
+      </details>
+
+      <details>
+        <summary>Proposez-vous de la maintenance ?</summary>
+        <p>Oui, nos contrats de maintenance commencent à 49 €/mois avec mises à jour et sauvegardes incluses.</p>
+      </details>
+
+      <details>
+        <summary>Travaillez-vous avec des clients à l'étranger ?</summary>
+        <p>Absolument ! Nous travaillons avec des clients en Europe et en Afrique du Nord par visioconférence.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Galerie</a>
+      <a href="contact.html">Contact</a>
+      <a href="#">Mentions légales</a>
+    </div>
+    <p>© 2025 Nova Studio — Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
